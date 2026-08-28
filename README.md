@@ -1,6 +1,6 @@
 ## Hello! I'm Erwin Leandro Marte
 
-[Portfolio](https://erwin-marte.netlify.app/) *(occasionally under maintenance)*
+[Portfolio](https://erwin-marte.netlify.app/) *(not updated since 2022/2023)*
 
 ##### About Me
 - Software developer at **Evenbytes S.L.** — web & mobile apps on Google Cloud.
