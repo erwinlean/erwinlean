@@ -1,12 +1,15 @@
 ## Hello! I'm Erwin Leandro Marte
 
-[Porfolio](https://erwin-marte.netlify.app/) (in maintenance or dont).
+[Portfolio](https://erwin-marte.netlify.app/) *(occasionally under maintenance)*
 
 ##### About Me
--  Currently working as a fullstack developer fulltime for Evenbytes S.L.
--  Currently working as a software developer at Criteria online as freelancer.
--  Learning GCP, GO, and lua (for nvim :)
-  
+- Software developer at **Evenbytes S.L.** — web & mobile apps on Google Cloud.
+- Freelance software developer at **Criteria Online** — PIM / eCommerce / ERP integrations.
+- Currently learning: Go, GCP internals, Rust, and NVIM :)
+
+##### Stack
+`TypeScript` `Angular` `Node.js` `Python` `GCP` `Firebase` `Docker` `And others`
+
 ##### Contact
 - [LinkedIn](https://www.linkedin.com/in/erwinmarte/)
-- [Email](mailto:erwin.mdq@gmail.com)
+- [erwin.mdq@gmail.com](mailto:erwin.mdq@gmail.com)
